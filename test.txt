@@ -1,0 +1,12 @@
+本地存在仓库  git init
+
+关联远程仓库  git remote add origin https://github.com/xiaomangguo75/chapter01.git
+
+同步远程仓库和本地仓库  git pull origin main 
+
+综上，可以看到远程仓库的内容 已经同步到本地仓库。
+
+本地新建一个测试文件，如test.txt
+git add 和git commit   git add test.txt    get commit  -m "add test.txt"  将文件添加并提交到本地仓库。
+
+将本地仓库修改（或者添加）的内容提交到远程仓库： git push origin main命令
